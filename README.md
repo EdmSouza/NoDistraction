@@ -37,14 +37,14 @@ cd NoDistraction
 npm ci
 ```
 
-Create a local `.env` file:
+Copy the provided [`.env.example`](.env.example) to a local `.env` file and set your own API key:
 
 ```dotenv
 GEMINI_API_KEY=your_api_key_here
 PORT=3000
 ```
 
-Keep your API key private. Do not commit the `.env` file.
+Keep your API key private. The `.gitignore` excludes local `.env` files and dependencies; never commit real credentials.
 
 ```bash
 npm start
@@ -84,6 +84,8 @@ NoDistraction/
 ├── server.js          # API, prompt and Gemini integration
 ├── package.json      # Dependencies and start command
 ├── package-lock.json # Dependency lockfile
+├── .env.example      # Local configuration template
+├── .gitignore        # Excludes secrets and dependencies
 └── LICENSE
 ```
 
